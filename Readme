@@ -1,1 +1,10 @@
 Upload your practical files in this repository. 
+Steps to follow:
+1.  click Fork in the top-right corner to create your own copy under your account.
+2. On your forked repository page, navigate to the file you want to change (or click Add file > Create new file / Upload files at the top of the file list).
+3. If you want to make changes in your previously uploaded file, simply click change (a pencil icon)
+4. Click the green Commit changes... button in the top-right corner.
+5. Submit the Pull Request: Clicking Propose changes will automatically take you to the Open a pull request screen. (If you made multiple file edits and navigated away, go back to your fork's main page, click the Contribute dropdown, and select Open pull request).
+ Check the dropdowns at the top to ensure base repository points to the original project (main) and head repository points to your fork and new branch.
+ Add a clear Title and Description explaining your changes.
+6. Click the green Create pull request button.
